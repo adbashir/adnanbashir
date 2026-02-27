@@ -1,0 +1,184 @@
+# Site configuration for Adnan Bashir Research Portfolio
+# Copy this file to your repository root as "_config.yml"
+# Then customize the social links section with YOUR information
+
+# Site settings
+title: Adnan Bashir
+author: Adnan Bashir
+description: ML Researcher | Unsupervised Learning, LLMs, Streaming Data Systems
+url: "https://your-username.github.io"
+baseurl: ""
+
+# Navigation
+navbar-links:
+  About: "aboutme"
+  Projects: "projects"
+  Publications: "publications"
+  Blog: "blog"
+
+# Social network links
+social-network-links:
+  email: "adnaan.bashir@gmail.com"
+  github: "your-github-username"
+  linkedin: "your-linkedin-profile-url"
+  google-scholar: "your-google-scholar-id"
+  twitter: "your-twitter-handle"
+  orcid: "your-orcid-id"
+
+# Footer
+footer-text: "ML Researcher & Data Systems Architect | © 2025 Adnan Bashir"
+footer-links-active:
+  email: true
+  github: true
+  linkedin: true
+  twitter: false
+  google-scholar: true
+  orcid: false
+
+# Appearance
+navbar-col: "#EAEAEA"
+navbar-text-col: "#404040"
+navbar-border-col: "#DDDDDD"
+page-col: "#FFFFFF"
+text-col: "#404040"
+link-col: "#008AFF"
+hover-col: "#0085A1"
+footer-bg-col: "#EAEAEA"
+footer-text-col: "#777777"
+footer-link-col: "#404040"
+footer-hover-col: "#0085A1"
+
+# Sharing buttons
+share-buttons-conf:
+  twitter: true
+  facebook: false
+  linkedin: true
+  pinterest: false
+  email: true
+  reddit: true
+  google-plus: false
+  stumbleupon: false
+  delicious: false
+  digg: false
+  tumblr: false
+
+# Build settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: 'highlight'
+
+highlighter: rouge
+
+# Permalink structure
+permalink: /:year/:month/:day/:title/
+paginate: 10
+
+# SEO & metadata
+keywords: "machine learning, unsupervised learning, LLM, streaming data, data science, anomaly detection"
+og_image: "/assets/img/profile.jpg"
+twitter:
+  card: summary_large_image
+  creator: "@your-twitter-handle"
+
+# Analytics (optional - add your tracking ID)
+google_analytics: "YOUR-ANALYTICS-ID"
+# disqus: "YOUR-DISQUS-SHORTNAME"  # For comments on blog posts
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-gist
+  - jekyll-include-cache
+  - jemoji
+
+# Exclude from build
+exclude:
+  - CHANGELOG.md
+  - CNAME
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - node_modules
+  - vendor
+  - .git
+  - .github
+  - .gitignore
+  - assets/fonts
+  - assets/js
+  - assets/css
+
+# Include files (optional)
+include:
+  - .htaccess
+  - _pages
+
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# Defaults
+defaults:
+  -
+    scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+      comments: false
+  -
+    scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      comments: false
+  -
+    scope:
+      path: "_projects"
+      type: "projects"
+    values:
+      layout: "page"
+
+# Theme settings
+remote_theme: daattali/beautiful-jekyll@6.0.1
+theme: jekyll-theme-beautiful-jekyll
+
+# Timezone
+timezone: UTC
+
+# Future posts
+future: false
+
+# Feed
+feed:
+  posts_limit: 10
+
+# Social media profiles for schema.org
+author_schema:
+  name: Adnan Bashir
+  url: https://your-username.github.io
+  sameAs:
+    - https://github.com/your-username
+    - https://linkedin.com/in/your-profile
+    - https://scholar.google.com/citations?user=YOUR-ID
+
+# Organization schema
+organization:
+  name: University of New Mexico, Data Science Lab
+  url: https://your-university-link.org
+  logo: /assets/img/university-logo.png
+
+# Site verification (optional)
+# google_site_verification: "YOUR-VERIFICATION-CODE"
+# msvalidate_01: "YOUR-VERIFICATION-CODE"
+
+# Custom RSS feed
+feed:
+  path: feed.xml
